@@ -33,4 +33,6 @@
 			- Taryn warned us the entrances are guarded by Magnifitis's creations (god of water, storms).
 - Cave entrance
 	- Hydra, we defeated it
-	- Lewis cast death ward on himself 
+		- Lewis cast death ward on himself 
+- Descent
+	- 
