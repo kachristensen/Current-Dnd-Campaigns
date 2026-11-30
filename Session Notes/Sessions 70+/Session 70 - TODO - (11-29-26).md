@@ -12,4 +12,5 @@
 		- Found an area with less life around it 
 - Next day - we met Taryn 
 	- She wasn't jealous of the chains. Rem and her walked away to talk.
-		- META: Taryn spying/infiltrating the LG's army. 
+		- META: Taryn spying/infiltrating the LG's army. Rem asked how many others are serving Zk's army - a dozen like her, also a couple hundred mortal cultists. 
+		- Rem told her he's going to depose the Rexum. Taryn promised to keep the convo about the fruit private. 
