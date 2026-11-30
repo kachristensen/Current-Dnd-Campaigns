@@ -36,4 +36,4 @@
 		- Lewis cast death ward on himself 
 - Descent
 	- Demonic skull carved into rock with large black gate, entrance to the underworld 
-		- Fight with a nightmare beast 
+		- Fight with a nightmare beast and some Aeorian Absorbers
