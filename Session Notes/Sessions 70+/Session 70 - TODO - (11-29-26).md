@@ -35,4 +35,5 @@
 	- Hydra, we defeated it
 		- Lewis cast death ward on himself 
 - Descent
-	- Skull carved into rock with large black gate 
+	- Demonic skull carved into rock with large black gate, entrance to the underworld 
+		- 
