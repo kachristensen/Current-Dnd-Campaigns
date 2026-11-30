@@ -32,4 +32,5 @@
 					- I mentioned she should ally herself with us against Xchimaltia.
 			- Taryn warned us the entrances are guarded by Magnifitis's creations (god of water, storms).
 - Cave entrance
-	- Hydra 
+	- Hydra, we defeated it
+	- 
