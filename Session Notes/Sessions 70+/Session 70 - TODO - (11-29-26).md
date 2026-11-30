@@ -24,3 +24,4 @@
 					- She used to be a seamstress. She poisoned her family. 
 			- Rem asked if she would ever turn her back against the gods, she refrained to answer. 
 				- Rem asked what she would do with the fruit. Taryn refrained to answer, she can't lie to Zk. 
+			- Taryn says the gods are intrigued, are hopeful that we'll accomplish the peace and order that the Rexum couldn't. 
