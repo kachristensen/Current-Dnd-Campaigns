@@ -37,4 +37,4 @@
 - Descent
 	- Demonic skull carved into rock with large black gate, entrance to the underworld 
 		- Fight with a nightmare beast and some Aeorian Absorbers
-			- Valindra exploded w/ Etifa's heart z
+			- Valindra exploded w/ Etifa's heart, hit Persephone, Rem, and Anicca. She looks extremely calm. 
