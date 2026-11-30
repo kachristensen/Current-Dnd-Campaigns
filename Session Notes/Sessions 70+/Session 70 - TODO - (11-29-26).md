@@ -17,4 +17,10 @@
 	- They had me cast tiny hut & Valindra cast Nondetection.
 		- Rem explained Zk's dream visit, plans to take the fruit for himself. Rem says it's a lot of power for one person, he just wants to cure the plague and help the people of Skediwen recover. 
 		- Taryn asked if Rem considered ascending himself. Rem just wants what is best -- less conflict and suffering.
-			- The GD hasn't necessarily forbid the gods from being involved but they came to that conclusion themselves. 
+			- The GD hasn't necessarily forbid the gods from being involved but they came to that conclusion themselves.
+			- I commented that the gods didn't have any familial loyalty. 
+			- Taryn mentioned her own existence was somewhat offensive to the gods, says she has some abyssal influence -- Taryn used to be mortal many years ago, but Xchimaltia gave her second chance - bound with a demonic essence.
+				- She died 200 years-ish ago. Only been 15 years since she's been back. She asked who wants to be dead.
+					- She used to be a seamstress. She poisoned her family. 
+			- Rem asked if she would ever turn her back against the gods, she refrained to answer. 
+				- Rem asked what she would do with the fruit. Taryn refrained to answer, she can't lie to Zk. 
