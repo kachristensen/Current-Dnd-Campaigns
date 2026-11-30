@@ -31,3 +31,5 @@
 					- Rem asked how we free her - she mentioned killing Zarunok. Technically she was created by Xchimaltia, all devils were, are on loan to Zk but owned by Xchi. Contractually bound. She obeys Zk.
 					- I mentioned she should ally herself with us against Xchimaltia.
 			- Taryn warned us the entrances are guarded by Magnifitis's creations (god of water, storms).
+- Cave entrance
+	- Hydra 
