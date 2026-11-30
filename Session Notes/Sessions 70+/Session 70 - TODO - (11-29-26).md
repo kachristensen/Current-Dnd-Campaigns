@@ -28,4 +28,4 @@
 				- Taryn says Zk rewards loyalty greatly. But she is concerned for her own wellbeing. Unless there was a way to not be so dependent on him, she can't really choose against him. 
 				- Rem asked how we can help her. Taryn asked why. Rem said she's a potential ally. Taryn joked about becoming a queen consort. 
 					- She said she's made mistakes in her previous life, and doesn't particularly enjoy being on a leash. But is looking out for herself selfishly, not the grander picture.
-					- Rem asked how we free her - she mentioned killing Zarunok. Technically she was created by Xchimaltia, all devils were, are on loan to Zk but owned by Xchi. Contractually bound. 
+					- Rem asked how we free her - she mentioned killing Zarunok. Technically she was created by Xchimaltia, all devils were, are on loan to Zk but owned by Xchi. Contractually bound. She obeys Zk. 
