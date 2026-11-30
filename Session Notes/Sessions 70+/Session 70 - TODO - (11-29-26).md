@@ -35,4 +35,4 @@
 	- Hydra, we defeated it
 		- Lewis cast death ward on himself 
 - Descent
-	- 
+	- Skull carved into rock with large black gate 
