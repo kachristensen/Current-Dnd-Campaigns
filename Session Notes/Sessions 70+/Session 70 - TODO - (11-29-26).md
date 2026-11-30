@@ -1,4 +1,4 @@
-###### Day 40
+###### Day 40-41
 ## Summary
 
 
@@ -6,4 +6,5 @@
 > 
    
 ## Notes
-- 
+- We spent the night at Temut 
+	- Rem asked Lewis a favor 
