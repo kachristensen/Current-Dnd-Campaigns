@@ -7,4 +7,4 @@
    
 ## Notes
 - We spent the night at Temut 
-	- Rem asked Lewis a favor 
+	- META: Rem asked Lewis a favor - to size up his armor, he seems to be growing bigger
