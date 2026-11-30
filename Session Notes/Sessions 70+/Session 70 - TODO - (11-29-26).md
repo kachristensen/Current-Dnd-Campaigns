@@ -10,3 +10,4 @@
 	- META: Rem asked Lewis a favor - to size up his armor, he seems to be growing bigger
 	- Valindra and I scouted, I polymorphed into a large black bird, flew her around to find the cave entrance
 		- Found an area with less life around it 
+- Next day - we met Taryn 
