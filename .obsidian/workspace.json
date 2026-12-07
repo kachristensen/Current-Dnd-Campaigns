@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Session Notes/Sessions 70+/Session 70 - TODO - (11-29-26).md",
+                "file": "Session Notes/Sessions 41-50/Session 46 - Rem's Ritual II - (5-10-26).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Session 70 - TODO - (11-29-26)"
+              "title": "Session 46 - Rem's Ritual II - (5-10-26)"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "smite",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -76,12 +76,12 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "af0f419608d3073b",
@@ -175,10 +175,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6f96cb28d5780cde",
+  "active": "292895759e1a043f",
   "lastOpenFiles": [
+    "Session Notes/Sessions 70+/Session 70 - The Underworld I- (11-29-26).md",
     "Session Notes/Sessions 61-70/Session 69 - Back to Maghaven X - (11-08-26).md",
-    "Session Notes/Sessions 70+/Session 70 - TODO - (11-29-26).md",
     "Session Notes/Sessions 61-70/Session 68 - Back to Maghaven VIX- (11-08-26).md",
     "Session Notes/Sessions 70+",
     "Persephone/Build.md",
