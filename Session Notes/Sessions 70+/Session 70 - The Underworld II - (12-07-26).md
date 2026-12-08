@@ -39,4 +39,4 @@
 	- I thanked the others. Was grateful for them being here.
 		- Lewis was very loyal and supportive. 
 	- Watch
-		- Valindra and Lewis - Lewis asked about Valindra speaking abyssal. She said it was used to keep stories. Draconic was for the more privileged. 
+		- Valindra and Lewis - Lewis asked about Valindra speaking abyssal. She said it was used to keep stories. Draconic was for the more privileged. Discussed teaching Lewis language. 
