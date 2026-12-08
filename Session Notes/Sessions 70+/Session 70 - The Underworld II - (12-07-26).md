@@ -35,4 +35,6 @@
 		- Mastenovti says he's willing to offer some intelligence. Offering his resources, looked at Ria specifically. 
 - Long rest
 	- I kicked Porto out of the dome.
-	- I brought up my concerns that the godly artifacts were altering the others. 
+	- I brought up my concerns that the godly artifacts were altering the others. I was concerned about it altering the others. 
+	- I thanked the others.
+		- Lewis was very loyal and supportive. 
