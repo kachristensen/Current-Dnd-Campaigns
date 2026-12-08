@@ -9,4 +9,5 @@
 - Post-fight
 	- Valindra resummoned Wuffi. Placed a hand on Rem's chest and came back to herself. Was completely normal, Rem explained what happened. Valindra kind of blacked out.
 	- We short rested
-	- Something flapping nearby 
+	- Something flapping nearby
+	- Door has celestial written in it "Those who stand at these gates, turn back yet ye turn your back to the gods and be plunged into evil."
