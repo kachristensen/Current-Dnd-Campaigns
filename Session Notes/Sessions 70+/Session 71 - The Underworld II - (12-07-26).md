@@ -43,4 +43,5 @@
 		- Ria and Lewis - Valindra asked if Ria was infected, Ria said yes, Perse stopped her from pulling the trigger. Ria said the emissary's info is unlikely, think wasting time on conjecture is pointless. Valindra spoke in hypotheticals, if they found a cure. Ria says it's false hope. 
 		- Ria and Perse. Ria is hurting herself with one of the needles. Perse tried to encourage her but said they would execute her if it comes to that. 
 		- Rem and Perse. She used paper writing to thank him. Told him about Ria. He said he would talk to her. She asked if he still felt himself. He said he was aware of the risks, didn't want to speak further despite the paper.
-			- Rem stepped out, found satyrs. He used the chains to command them to approach. Bulezau attacked us. Baliri Demons also (donkey lobsters). Some fled north as we started killing them.
+			- Rem stepped out, found satyrs. He used the chains to command them to approach. Bulezau attacked us. Baliri Demons also (donkey lobsters). Some fled as we started killing them.
+				- 2 escaped.
