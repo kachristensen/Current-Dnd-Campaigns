@@ -32,3 +32,4 @@
 			- Maelstrom is antithical to demonkind, barrier. Mortals might be able to penetrate.
 			- Valindra asked what ailed Mastenovti, he isn't at liberty to say
 			- I said we would consider the offer but I'm more interested in negotiating an alliance. 
+		- Mastenovti says he's willing to offer some intelligence. Offering his resources, looked at Ria specifically. 
