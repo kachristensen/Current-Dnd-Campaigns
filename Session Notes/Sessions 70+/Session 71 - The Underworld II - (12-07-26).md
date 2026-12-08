@@ -41,4 +41,4 @@
 	- Watch
 		- Valindra and Lewis - Lewis asked about Valindra speaking abyssal. She said it was used to keep stories. Draconic was for the more privileged. Discussed teaching Lewis language. 
 		- Ria and Lewis - Valindra asked if Ria was infected, Ria said yes, Perse stopped her from pulling the trigger. Ria said the emissary's info is unlikely, think wasting time on conjecture is pointless. Valindra spoke in hypotheticals, if they found a cure. Ria says it's false hope. 
-		- Ria and Perse. Ria is hurting herself with one of the needles.
+		- Ria and Perse. Ria is hurting herself with one of the needles. Perse tried to encourage her but said they would execute her if it comes to that. 
