@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "smite",
+                "query": "smote",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -76,8 +76,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -175,7 +174,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "292895759e1a043f",
+  "active": "cb95ffbf2d978591",
   "lastOpenFiles": [
     "Session Notes/Sessions 70+/Session 70 - The Underworld I- (11-29-26).md",
     "Session Notes/Sessions 61-70/Session 69 - Back to Maghaven X - (11-08-26).md",
