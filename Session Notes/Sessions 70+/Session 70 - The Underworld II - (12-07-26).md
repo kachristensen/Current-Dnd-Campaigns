@@ -17,4 +17,4 @@
 		- Mastenovti is cautiously optimistic. He's disappointed in the werewolf thing but not mad. Porto is here to escort us if needed. 
 			- We agreed to a meeting with some of his emissaries 
 - Meeting
-	- Dry moss, gnarled trees. River of acid. 
+	- Dry moss, gnarled trees that seem like they're breathing. River of acid. 
