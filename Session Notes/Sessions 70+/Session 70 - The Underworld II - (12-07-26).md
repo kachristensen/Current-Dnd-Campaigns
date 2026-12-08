@@ -15,3 +15,4 @@
 	- Rem used the chains to command it to open 
 	- Scuttling claws nearby. Lewis and Perse spotted Porto. Perse invited Porto to sit on her arm but he decllined. 
 		- Mastenovti is cautiously optimistic. He's disappointed in the werewolf thing but not mad. Porto is here to escort us if needed. 
+			- We agreed to a meeting with some of his emissaries 
