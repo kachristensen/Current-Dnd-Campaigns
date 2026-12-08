@@ -11,3 +11,5 @@
 	- We short rested
 	- Something flapping nearby
 	- Door has celestial written in it "Those who stand at these gates, turn back yet ye turn your back to the gods and be plunged into evil."
+		- I mage handed, found some grooves that indicated it could open
+		- Rem used the chains to command it to open 
