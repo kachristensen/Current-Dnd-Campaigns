@@ -19,4 +19,4 @@
 - Meeting
 	- Dry moss, gnarled trees that seem like they're breathing. River of acid. 
 		- Valindra cast Jump on Manny
-	- Porto escorted us to a cave with insect people and a large demon holding a book. 
+	- Porto escorted us to a cave with insect people and a large demon holding a book. **Gradoro** is his name. He insulted Valindra a bit for being stupid. He's been hired to do negotiation. 
