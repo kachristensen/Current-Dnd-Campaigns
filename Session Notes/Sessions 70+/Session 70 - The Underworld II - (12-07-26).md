@@ -13,4 +13,5 @@
 - Door has celestial written in it "Those who stand at these gates, turn back yet ye turn your back to the gods and be plunged into evil."
 	- I mage handed, found some grooves that indicated it could open
 	- Rem used the chains to command it to open 
-	- Scuttling claws nearby. Lewis and Perse spotted Porto. 
+	- Scuttling claws nearby. Lewis and Perse spotted Porto. Perse invited Porto to sit on her arm but he decllined. 
+		- Mastenovti is cautiously optimistic. He's disappointed in the werewolf thing but not mad. Porto is here to escort us if needed. 
