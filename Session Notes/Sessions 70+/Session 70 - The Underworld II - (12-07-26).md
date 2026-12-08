@@ -31,3 +31,4 @@
 			- I asked if Mastenovti would consider a alliance, he would if Ke Skep would. 
 			- Maelstrom is antithical to demonkind, barrier. Mortals might be able to penetrate.
 			- Valindra asked what ailed Mastenovti, he isn't at liberty to say
+			- I said we would consider the offer but I'm more interested in negotiating an alliance. 
