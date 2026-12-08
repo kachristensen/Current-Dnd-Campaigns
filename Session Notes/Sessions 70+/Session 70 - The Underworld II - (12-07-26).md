@@ -20,3 +20,14 @@
 	- Dry moss, gnarled trees that seem like they're breathing. River of acid. 
 		- Valindra cast Jump on Manny
 	- Porto escorted us to a cave with insect people and a large demon holding a book. **Gradoro** is his name. He insulted Valindra a bit for being stupid. He's been hired to do negotiation. 
+		- I asked about the other demon lords, lay of the land. He showed me his book.
+			- 4 oldest demon lords still rule, the oldest. He doesn't have any particular preferences on who we take out. 
+			- NW - Baga Jatar, magma & stone, sedentary, body has begun to weaken. 
+			- SW - Kimiltu Basmu, fat and indolent, hasn't moved for centuries. 
+			- NE - Mastenovti
+			- Center - Ke Skepcis, elusive hermit, in the maelstrom. Has barred himself in the castle for generations, erected a protective barrier. Can't figure out how to get through. 
+			- SE - Xchimaltia, god of death resides there. Has an infinte army. 
+		- I asked why they hadn't allied vs Xchim, Ke Skep would be the most helpful if they formed a coalition, without him it would be hard. 
+			- I asked if Mastenovti would consider a alliance, he would if Ke Skep would. 
+			- Maelstrom is antithical to demonkind, barrier. Mortals might be able to penetrate.
+			- Valindra asked what ailed Mastenovti, he isn't at liberty to say
