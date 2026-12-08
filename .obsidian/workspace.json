@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "smote",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -80,8 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "af0f419608d3073b",
@@ -175,7 +174,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6f96cb28d5780cde",
+  "active": "cb95ffbf2d978591",
   "lastOpenFiles": [
     "Session Notes/Sessions 70+/Session 70 - The Underworld I - (11-29-26).md",
     "Session Notes/Sessions 70+/Session 70 - The Underworld II - (12-07-26).md",

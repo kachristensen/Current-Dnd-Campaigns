@@ -36,5 +36,7 @@
 - Long rest
 	- I kicked Porto out of the dome.
 	- I brought up my concerns that the godly artifacts were altering the others. I was concerned about it altering the others. 
-	- I thanked the others.
+	- I thanked the others. Was grateful for them being here.
 		- Lewis was very loyal and supportive. 
+	- Watch
+		- Valindra and Lewis - Lewis asked about Valindra speaking abyssal. She said it was used to keep stories. Draconic was for the more privileged. 
