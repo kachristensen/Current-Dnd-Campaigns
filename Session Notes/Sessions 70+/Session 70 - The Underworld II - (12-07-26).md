@@ -18,4 +18,5 @@
 			- We agreed to a meeting with some of his emissaries 
 - Meeting
 	- Dry moss, gnarled trees that seem like they're breathing. River of acid. 
-		- Valindra cast Jump on Manny 
+		- Valindra cast Jump on Manny
+	- Porto escorted us to a cave with insect people and a large demon holding a book. 
