@@ -80,8 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "af0f419608d3073b",
@@ -175,7 +174,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "35fae5bd3dbfe649",
+  "active": "cb95ffbf2d978591",
   "lastOpenFiles": [
     "Session Notes/Sessions 21-30/23 - Maghaven VII (9-28-25).md",
     "Session Notes/Sessions 70+/Session 71 - The Underworld II - (12-07-26).md",
