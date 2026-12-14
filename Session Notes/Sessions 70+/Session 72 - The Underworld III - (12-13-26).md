@@ -24,3 +24,6 @@
 			- Fulad said now that the way is clear, we have to pay a toll. Ria asked the Udaak to ensure our way isn't blocked. It tackled him. We entered combat. I commanded him to flee. He ran. We killed the vrocks.
 - Long rest
 	- Valindra taught Lewis some basic Abyssal, where is the bathroom
+	- Validra and Perse
+		- Valindra never formally learned Draconic, she just learnt the day she got Wuffi
+		- I asked if she felt any different due to the draconic hearts/heart of etifa. She feels stronger magically but not no physical effects. 
