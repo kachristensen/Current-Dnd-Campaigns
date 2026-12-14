@@ -35,4 +35,4 @@
 		- Ria and Perse watch
 			- Porto says the presence of the diseased one is requested by those who wish to speak with her alone. He says big arm little arm. They represent Mastenovti. Ria declined. I told her what Hypithia mentioned to Valindra.
 		- Ria and Rem Watch
-			- Gradoro came back, a blue figure cast dispel magic on the dome. 
+			- Gradoro came back, a blue figure cast dispel magic on the dome. He asked to speak with Ria privately. 
