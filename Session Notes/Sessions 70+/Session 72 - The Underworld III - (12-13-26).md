@@ -27,3 +27,5 @@
 	- Validra and Perse
 		- Valindra never formally learned Draconic, she just learnt the day she got Wuffi
 		- I asked if she felt any different due to the draconic hearts/heart of etifa. She feels stronger magically but not no physical effects. 
+		- Valindra asked me why we were in the center of the underworld. She asked how I felt being down here.
+			- She doesn't know how it would feel like going back home. 
