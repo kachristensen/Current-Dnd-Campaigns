@@ -49,4 +49,4 @@
 	- Lewis was considering the offer. Said they want to remove a chess piece off the board, so do we. 
 		- Ria pointed out Hypithia said that there were no cures. Just can stabilize it. 
 	- Lewis, Valindra seemed to be considering the offer. Rem was extremely resistant. Ria required more info.
-	- Ria and Rem watch
+	- Ria and Rem watch. Rem gave Ria his beard oil and she threw it in his direction. Ria screamed in rage. 
