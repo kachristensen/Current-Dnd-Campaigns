@@ -23,4 +23,4 @@
 			- Ria subtle spell cast charm monster on it. She told it to move aside. The giant rock got up on two legs, a massive creature with rocky kin. Called an Udaak. 
 			- Fulad said now that the way is clear, we have to pay a toll. Ria asked the Udaak to ensure our way isn't blocked. It tackled him. We entered combat. I commanded him to flee. He ran. We killed the vrocks.
 - Long rest
-- 
+	- Valindra taught Lewis some basic Abyssal, where is the bathroom
