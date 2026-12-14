@@ -50,3 +50,4 @@
 		- Ria pointed out Hypithia said that there were no cures. Just can stabilize it. 
 	- Lewis, Valindra seemed to be considering the offer. Rem was extremely resistant. Ria required more info.
 	- Ria and Rem watch. Rem gave Ria his beard oil and she threw it in his direction. Ria screamed in rage. 
+	- Lewis sent Portoa  Message: META - Porto, have them put their terms in writing. I respect the law. No trickery or heresy against my party. I tread a fine line; don't test my trust.
