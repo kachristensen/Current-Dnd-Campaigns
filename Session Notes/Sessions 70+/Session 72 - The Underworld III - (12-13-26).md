@@ -21,4 +21,4 @@
 			- Rem commanded the rock to flee. Rock resisted.
 		- Demon's name is Fulad. He's a free roamer. No reason to follow demon lords these days. I marveled that we were having a peaceful conversation. 
 			- Ria subtle spell cast charm monster on it. She told it to move aside. The giant rock got up on two legs, a massive creature with rocky kin. Called an Udaak. 
-			- Fulad said now that the way is clear, we have to pay a toll. Ria asked the Udaak to ensure our way isn't blocked. 
+			- Fulad said now that the way is clear, we have to pay a toll. Ria asked the Udaak to ensure our way isn't blocked. It tackled him. We entered combat.
