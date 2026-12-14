@@ -8,4 +8,4 @@
 ## Notes
 - Finishing long rest
 	- I inspected the bodies - just beasts, not rank and file
-	- Rem pulled Ria away for a walk, META: pulled out the letter, said he would execute it when she wants, but doesn't think it's time yet. He asks her to persist. Ria asked if Perse put him up to this. Rem said all have expressed concern. Ria told him of her vision in the inn, this time she awoke infected and we cut out the flesh, but she wonders if it's enough. Ria clarified she's being practical, doesn't wish to threaten us or to be lost to XT. Rem encouraged her confidence, she's not alone. 
+	- Rem pulled Ria away for a walk, META: pulled out the letter, said he would execute it when she wants, but doesn't think it's time yet. He asks her to persist. Ria asked if Perse put him up to this. Rem said all have expressed concern. Ria told him of her vision in the inn, this time she awoke infected and we cut out the flesh, but she wonders if it's enough. Ria clarified she's being practical, doesn't wish to threaten us or to be lost to XT. Rem encouraged her confidence, she's not alone. She dislikes what the bracer of Ciripetti is doing to her. 
