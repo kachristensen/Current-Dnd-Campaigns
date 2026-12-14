@@ -15,3 +15,4 @@
 	- Valindra gift of alacrity-d herself and Rem 
 	- Lewis cast create food/water for ourselves and mammoth
 	- Travelled for 6 hours 
+		- Encounter - gravelly voice, telepathy.  Asked if we were mortals. 
