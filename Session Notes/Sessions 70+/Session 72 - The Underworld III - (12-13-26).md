@@ -15,4 +15,5 @@
 	- Valindra gift of alacrity-d herself and Rem 
 	- Lewis cast create food/water for ourselves and mammoth
 	- Travelled for 6 hours 
-		- Encounter - gravelly voice, telepathy.  Asked if we were mortals. 
+		- Encounter - gravelly voice, telepathy.  Asked if we were mortals. Rem responded yes. Asked if we could speak Abyssal. He said the road is closed and we'll have to turn around. I asked if he enforces it, he said no, pointed to the back. A large stone, giant rock blocking it, appeared here out of nowhere. 
+		- We're surrounded by vulture-like creatures as well. 
