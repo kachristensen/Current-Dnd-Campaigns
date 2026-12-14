@@ -37,3 +37,6 @@
 		- Ria and Rem Watch
 			- Gradoro came back, a blue figure cast dispel magic on the dome. He asked to speak with Ria privately. Ria said to speak openly. 
 			- The blue woman stepped forward, inspected Ria, said she was inflicted with multiple things. Mentioned the Apex Queen, said her changes are set in stone. But demons can cure the ailments. Ria asked for directness. If we do Mastenovti's favor, he can provide us with something. She doesn't know but the coven leader could tell more. Ria told them off.
+		- Gradoro in Abyssal tried to convince me to convince the others to ally with them. I said I wanted to for my own ends but my companions would not.
+		- He asked Rem doesn't he want to kill a demon lord? Rem said not in the service of another. 
+		- He asked if Lewis wanted to help his friend. 
