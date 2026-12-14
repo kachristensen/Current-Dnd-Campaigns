@@ -33,4 +33,4 @@
 					- She did tell me about that Hypithia said Ria may have an option related to it in the morning.
 			- Valindra heard talking during our watch, 2 voices speaking to the north. Informed me. 
 		- Ria and Perse watch
-			- Porto says the presence of the diseased one is requested by those who wish to speak with her alone. He says big arm little arm. They represent Mastenovti.
+			- Porto says the presence of the diseased one is requested by those who wish to speak with her alone. He says big arm little arm. They represent Mastenovti. Ria declined. I told her what Hypithia mentioned to Valindra.
