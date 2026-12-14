@@ -45,3 +45,4 @@
 		- Gradoro says he is a yugoloth, between devils and demons. They love money. 
 			- I flipped him a gold. 
 			- He can enforce the contract. 
+		- He gave Valindra a piece of paper. Say his name and burn the paper, and he will be back. 
