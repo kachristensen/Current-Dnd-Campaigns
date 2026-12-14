@@ -43,3 +43,5 @@
 		- I said the only thing that would sway my companions would be an alliance of peace, working together to build a better future. He offered a short term peace, a few centuries. Rem declined. 
 		- Also offered 5k platinum.
 		- Gradoro says he is a yugoloth, between devils and demons. They love money. 
+			- I flipped him a gold. 
+			- He can enforce the contract. 
