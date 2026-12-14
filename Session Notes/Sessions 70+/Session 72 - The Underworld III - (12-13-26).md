@@ -46,3 +46,5 @@
 			- I flipped him a gold. 
 			- He can enforce the contract. 
 		- He gave Valindra a piece of paper. Say his name and burn the paper, and he will be back. 
+	- Lewis was considering the offer. Said they want to remove a chess piece off the board, so do we. 
+		- Ria pointed out Hypithia said that there were no cures. 
