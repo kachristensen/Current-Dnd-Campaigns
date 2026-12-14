@@ -16,4 +16,9 @@
 	- Lewis cast create food/water for ourselves and mammoth
 	- Travelled for 6 hours 
 		- Encounter - gravelly voice, telepathy.  Asked if we were mortals. Rem responded yes. Asked if we could speak Abyssal. He said the road is closed and we'll have to turn around. I asked if he enforces it, he said no, pointed to the back. A large stone, giant rock blocking it, appeared here out of nowhere. 
-		- We're surrounded by vulture-like creatures as well. 
+			- It appears to be breathing. 
+		- We're surrounded by vulture-like creatures as well. The demon shooed the rocs away.
+			- Rem commanded the rock to flee. Rock resisted.
+		- Demon's name is Fulad. He's a free roamer. No reason to follow demon lords these days. I marveled that we were having a peaceful conversation. 
+			- Ria subtle spell cast charm monster on it. She told it to move aside. The giant rock got up on two legs, a massive creature with rocky kin. Called an Udaak. 
+			- Fulad said now that the way is clear, we have to pay a toll. Ria asked the Udaak to ensure our way isn't blocked. 
