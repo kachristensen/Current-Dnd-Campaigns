@@ -38,3 +38,5 @@
 			- We crossed ok without fighting any monsters and continued off on the other side
 			- Some of us were seasick
 	- Entered a tunnel below the cave
+		- A voice called out in abyssal asking who we were. I called out and said I was Persephone with my comrades, looking for Ke Skepcis. They asked if we had a means to get there. I said we were looking for the way if they could point us.
+		- Four demons, two small guys, two big ones. They asked if we were friends of KS, I said yes. 
