@@ -21,4 +21,6 @@
 	- Ria asked about the removal of the heart. If something happened to it, she would die, but the night hags will keep it safe, they're interested in its corruption. They want to keep it, Ria would be a hostage. Ria demanded she gets to keep the heart in her possession, we'll find our own way to seal it. Lewis asked what they want with it - to experiment and study it. They want to meld it with yugoloths.
 	- The hag has been around from before the GD came to this world, she knows what sleeps beyond and what its power is. 
 - We spoke in a huddle
-	- Lewis was pushing Ria heavily to consider the fix 
+	- Lewis was pushing Ria heavily to consider the fix
+	- Perse and Rem were aligned on staying neutral. We've learned more by this from having the contract in writing
+	- Lewis said it was outrageous but apologized to Gradoro. He said if he wasted his time again he will pay him. 
