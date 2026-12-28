@@ -27,4 +27,5 @@
 	- Rem was pissed at Lewis, told him not to arrange secret meetings without our knowledge or consent.
 		- Porto sat closer next to Lewis after the convo
 - Continued through the cave
-	- Big bright warm light, lava lake. A humanoid in a wooden boat on the lake edge. 
+	- Big bright warm light, lava lake. A humanoid in a wooden boat on the lake edge.
+		- I know of creatures like this, Marinoloths 
