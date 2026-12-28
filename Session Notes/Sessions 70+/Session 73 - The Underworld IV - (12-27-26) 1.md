@@ -18,4 +18,5 @@
 > Mastenovti
 - Mastenovti hasn't signed the contract yet. When he signs it, if he breaks it, then the bond that keeps his physical form tangible will dissolve and he will be a pile of abyssal liquid. 
 	- Perse and Gradoro asked lewis why he was considering the deal. Lewis says we are too heated and too absent minded of our tasks, preoccupied with other things. But not everything is about one of us. 
-	- Ria asked about the removal of the heart. If something happened to it, she would die, but the night hags will keep it safe, they're interested in its corruption. They want to keep it, Ria would be a hostage. Ria demanded she gets to keep the heart in her possession, we'll find our own way to seal it. Lewis asked what they want with it - to experiment and study it. They want to meld it with yugoloths. 
+	- Ria asked about the removal of the heart. If something happened to it, she would die, but the night hags will keep it safe, they're interested in its corruption. They want to keep it, Ria would be a hostage. Ria demanded she gets to keep the heart in her possession, we'll find our own way to seal it. Lewis asked what they want with it - to experiment and study it. They want to meld it with yugoloths.
+	- The hag has been around from before the GD came to this world, she knows what sleeps beyond and what its power is. 
