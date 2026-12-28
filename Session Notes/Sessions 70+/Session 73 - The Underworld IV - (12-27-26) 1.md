@@ -34,3 +34,6 @@
 			- Valindra asked how he dealt with the barrier around the center.
 			- It's 840 ft across. There is a hazy cloud of smoke 40ft above us, every so often there are things moving in it. 
 		- Ria suggested we polymorph Manny to get him across, I polymorphed him into a tiny turtle and put him in my pocket. 
+		- I tiny hut'd the ship
+			- We crossed ok without fighting any monsters and continued off on the other side
+- 
