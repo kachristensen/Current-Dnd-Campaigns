@@ -28,4 +28,7 @@
 		- Porto sat closer next to Lewis after the convo
 - Continued through the cave
 	- Big bright warm light, lava lake. A humanoid in a wooden boat on the lake edge.
-		- I know of creatures like this, Marinoloths 
+		- I know of creatures like this, Marinoloths. Spoke telepathically in common.
+		- Valindra said it would be worth knowing. 100g a head, can take us anywhere on the lake.
+			- Does he offer protection? Yes, he showed us, machinery that transformed the boat into a battle ship. 
+			- Valindra asked how he dealt with the barrier around the center. 
