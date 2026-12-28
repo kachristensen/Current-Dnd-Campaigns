@@ -31,4 +31,5 @@
 		- I know of creatures like this, Marinoloths. Spoke telepathically in common.
 		- Valindra said it would be worth knowing. 100g a head, can take us anywhere on the lake.
 			- Does he offer protection? Yes, he showed us, machinery that transformed the boat into a battle ship. 
-			- Valindra asked how he dealt with the barrier around the center. 
+			- Valindra asked how he dealt with the barrier around the center.
+			- It's 840 ft across. 
