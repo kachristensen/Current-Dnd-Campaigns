@@ -16,4 +16,4 @@
 > She shall live without it, and the corruption within her shall spread no further. Her heart shall beat on, beyond her command.
 > Should I break my word, may the Abyss feast on my name.
 > Mastenovti
-- Mastenovti hasn't signed the contract yet 
+- Mastenovti hasn't signed the contract yet. When he signs it, if he breaks it, then the bond that keeps his physical form tangible will dissolve and he will be a pile of abyssal liquid. 
