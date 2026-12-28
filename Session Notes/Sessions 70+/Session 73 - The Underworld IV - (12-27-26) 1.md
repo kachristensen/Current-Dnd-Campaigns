@@ -24,3 +24,7 @@
 	- Lewis was pushing Ria heavily to consider the fix
 	- Perse and Rem were aligned on staying neutral. We've learned more by this from having the contract in writing
 	- Lewis said it was outrageous but apologized to Gradoro. He said if he wasted his time again he will pay him. 
+	- Rem was pissed at Lewis, told him not to arrange secret meetings without our knowledge or consent.
+		- Porto sat closer next to Lewis after the convo
+- Continued through the cave
+	- Big bright warm 
