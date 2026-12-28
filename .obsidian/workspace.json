@@ -28,12 +28,17 @@
             "id": "9e789a55b9d6471e",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.16.2"
+                "file": "Session Notes/Sessions 70+/Session 73 - The Underworld IV - (12-27-26) 1.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.16.2"
+              "icon": "lucide-file",
+              "title": "Session 73 - The Underworld IV - (12-27-26) 1"
             }
           }
         ],
@@ -192,8 +197,9 @@
   },
   "active": "9e789a55b9d6471e",
   "lastOpenFiles": [
-    "Session Notes/Sessions 70+/Session 71 - The Underworld II - (12-07-26).md",
     "Session Notes/Sessions 70+/Session 72 - The Underworld III - (12-13-26).md",
+    "Session Notes/Sessions 70+/Session 73 - The Underworld IV - (12-27-26) 1.md",
+    "Session Notes/Sessions 70+/Session 71 - The Underworld II - (12-07-26).md",
     "Session Notes/Sessions 70+/Session 70 - The Underworld I - (11-29-26).md",
     "Session Notes/Sessions 21-30/23 - Maghaven VII (9-28-25).md",
     "Session Notes/Sessions 41-50/Session 46 - Rem's Ritual II - (5-10-26).md",
@@ -219,7 +225,6 @@
     "Session Notes/Sessions 51-60/Session 52 - Valdrheim VI - (6-21-26).md",
     "Session Notes/Sessions 51-60/Session 51 - Valdrheim V - (6-14-26).md",
     "Session Notes/Sessions 51-60/Session 53 - Valdrheim VI - (6-28-26).md",
-    "Session Notes/Sessions 51-60/Session 60 - Back to Maghaven III - (9-6-26).md",
     "Session Notes/Sessions 61-70",
     "References/At the Rexum's Behest.pdf",
     "References/Loot/Shield of Foshorey 2.png",
