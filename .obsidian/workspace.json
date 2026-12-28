@@ -15,13 +15,29 @@
               "state": {
                 "file": "Session Notes/Sessions 70+/Session 72 - The Underworld III - (12-13-26).md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Session 72 - The Underworld III - (12-13-26)"
             }
+          },
+          {
+            "id": "9e789a55b9d6471e",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.16.2"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -174,7 +190,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "35fae5bd3dbfe649",
+  "active": "9e789a55b9d6471e",
   "lastOpenFiles": [
     "Session Notes/Sessions 70+/Session 71 - The Underworld II - (12-07-26).md",
     "Session Notes/Sessions 70+/Session 72 - The Underworld III - (12-13-26).md",
