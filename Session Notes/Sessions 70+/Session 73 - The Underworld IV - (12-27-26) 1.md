@@ -36,4 +36,4 @@
 		- Ria suggested we polymorph Manny to get him across, I polymorphed him into a tiny turtle and put him in my pocket. 
 		- I tiny hut'd the ship
 			- We crossed ok without fighting any monsters and continued off on the other side
-- 
+			- Some of us are 
