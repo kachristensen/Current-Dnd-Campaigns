@@ -32,4 +32,4 @@
 		- Valindra said it would be worth knowing. 100g a head, can take us anywhere on the lake.
 			- Does he offer protection? Yes, he showed us, machinery that transformed the boat into a battle ship. 
 			- Valindra asked how he dealt with the barrier around the center.
-			- It's 840 ft across. 
+			- It's 840 ft across. There is a hazy cloud of smoke 40ft above us, every so often there are things moving in it. 
